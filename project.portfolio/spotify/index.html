@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Spotify Clone</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+       
+<!-- TOP NAVBAR -->
+
+<div class="top-navbar">
+
+    <div class="nav-left">
+        <i class="fa-brands fa-spotify"></i>
+        <span>Spotify</span>
+    </div>
+
+    <div class="nav-center">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" placeholder="What do you want to play?">
+    </div>
+
+    <div class="nav-right">
+        <a href="#">Premium</a>
+        <a href="#">Support</a>
+        <a href="#">Download</a>
+    </div>
+
+</div>
+ <!-- MAIN -->
+   <div class="cantainer">
+        <div class="songlist">
+            <h2> MY PLAYLIST </h2>
+                <div>
+                    
+                    <div class="songitem"> 
+                       <img src="cover1.jpg" alt="1">
+                       <span>Saheba Samundar</span>
+                       <span class="songlistplay"><span class="timestamp">05.30 <i class="fa-solid fa-play songPlay" data-index="1"></i></span></span>
+                    </div>
+                     <div class="songitem"> 
+                       <img src="cover2.jpg" alt="1">
+                       <span>Bekhyali</span>    
+                       <span class="songlistplay"><span class="timestamp">05.30 <i class="fa-solid fa-play songPlay" data-index="2"></i></span></span>
+                    </div>
+                     <div class="songitem"> 
+                       <img src="cover3.jpg" alt="1">
+                       <span>Let Me Love You</span>
+                       <span class="songlistplay"><span class="timestamp">05.30 <i class="fa-solid fa-play songPlay" data-index="3"></i></span></span>
+                    </div>
+                     <div class="songitem"> 
+                       <img src="cover4.jpg" alt="1">
+                       <span>Let Me Love You</span>
+                       <span class="songlistplay"><span class="timestamp">05.30 <i class="fa-solid fa-play songPlay" data-index="4"></i></span></span>
+                    </div>
+                     <div class="songitem"> 
+                       <img src="cover3.jpg" alt="1">
+                       <span>Let Me Love You</span>
+                       <span class="songlistplay"><span class="timestamp">05.30 <i class="fa-solid fa-play songPlay" data-index="5"></i></span></span>
+                    </div>
+                     <div class="songitem"> 
+                       <img src="cover2.jpg" alt="1">
+                       <span>Let Me Love You</span>
+                       <span class="songlistplay"><span class="timestamp">05.30<i class="fa-solid fa-play songPlay" data-index="6"></i></span></span>
+                    </div>
+                     <div class="songitem"> 
+                       <img src="cover1.jpg" alt="1">
+                       <span>Let Me Love You</span>
+                       <span class="songlistplay"><span class="timestamp">05.30<i class="fa-solid fa-play songPlay" data-index="7"></i></span></span>
+                    </div>
+                     <div class="songitem"> 
+                       <img src="cover1.jpg" alt="1">
+                       <span>Let Me Love You</span>
+                       <span class="songlistplay"><span class="timestamp">05.30 <i class="fa-solid fa-play songPlay" data-index="8"></i></span></span>
+                    </div>
+                     <div class="songitem"> 
+                       <img src="cover1.jpg" alt="1">
+                       <span>Let Me Love You</span>
+                       <span class="songlistplay"><span class="timestamp">05.30 <i class="fa-solid fa-play songPlay" data-index="9"></i></span></span>
+                    </div>
+                    <div class="songitem"> 
+                       <img src="cover1.jpg" alt="1">
+                       <span>Let Me Love You</span>
+                       <span class="songlistplay"><span class="timestamp">05.30 <i class="fa-solid fa-play songPlay" data-index="10"></i></span></span>
+                    </div>
+                </div>
+            </div>          
+            <div class="song banner"></div>
+        </div>
+    </div>
+
+<!-- PLAYER -->
+   <div class="bottom">
+
+    <div class="song-info">
+        
+        <div>
+            <span id="songName">My Song 1</span><br>
+            <small id="time">0:00</small>
+        </div>
+    </div>
+            <input type="range" id="progressbar" min="0" max="100">
+
+    <audio id="audio"></audio>
+
+    <div class="controls">
+        <i id="prev" class="fa-solid fa-backward"></i>
+        <i id="masterPlay" class="fa-solid fa-play"></i>
+        <i id="next" class="fa-solid fa-forward"></i>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+

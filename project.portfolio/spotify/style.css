@@ -1,0 +1,174 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: antiquewhite;
+}
+
+/* MAIN */
+
+.cantainer {
+    flex: 1;
+    padding: 20px;
+    width: 95%;
+    min-height: 71vh;
+    background-color: #080707;
+    color: aliceblue;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 23px auto;
+    height: 5, 6, 6;
+    border-radius: 12px;
+    padding: 34px;
+    display: flex;
+    background-image: url(eb37d41e-030d-4911-9eef-9a53ca21b412.png)
+}
+
+/* TOP NAVBAR */
+.top-navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #000;
+    padding: 12px 25px;
+}
+
+/* LEFT */
+.nav-left {
+    display: flex;
+    align-items: center;
+    color: #1DB954;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.nav-left i {
+    font-size: 29px;
+    margin-right: 8px;
+}
+
+/* CENTER SEARCH */
+
+.nav-center {
+    display: flex;
+    align-items: center;
+    background: rgb(39, 39, 39);
+    padding: 10px 18px;
+    border-radius: 25px;
+    width: 720px;
+}
+
+.nav-center i {
+    color: #b3b3b3;
+    margin-right: 10px;
+}
+
+.nav-center input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    width: 100%;
+}
+
+.nav-center input::placeholder {
+    color: #b3b3b3;
+}
+
+/* RIGHT */
+.nav-ribght a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+/* PLAYER */
+.bottom {
+    position: sticky;
+    height: 130px;
+    background: #000;
+    bottom: 0;
+    justify-content: center;
+    text-align: center;
+    font-style: normal;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    border-radius: 20px;
+}
+
+/* RIGHT */
+.nav-right a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: bold;
+}
+
+.nav-right a:hover {
+    color: #1DB954;
+}
+
+.song-info {
+    display: flex;
+    align-items: center;
+}
+
+.song-info img {
+    width: 50px;
+    height: 50px;
+    margin-right: 10px;
+    color: white;
+}
+
+#progress {
+    width: 80vw;
+    text-align: center;
+}
+
+#progressbar {
+    width: 80vw;
+    text-align: center;
+    cursor: pointer;
+}
+
+.songitem {
+    height: 57px;
+    display: flex;
+    background-color: white;
+    width: 600px;
+    color: black;
+    margin: 12px 0;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 34px;
+    font-style: bold;
+    font-weight: bold;
+
+}
+
+.songitem img {
+    width: 40px;
+    margin: 0 25px 0;
+    border-radius: 34px;
+}
+
+.timestamp {
+    margin: 0 23px;
+}
+
+/* icons */
+
+.controls i {
+    font-size: 20px;
+    margin: 10px;
+    cursor: pointer;
+    color: antiquewhite;
+}
+
+.controls i:hover {
+    color: #1DB954;
+}
